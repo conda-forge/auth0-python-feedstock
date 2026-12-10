@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "6.11.0"
+  version: "6.12.0"
 
 package:
   name: auth0-python
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/a/auth0-python/auth0_python-${{ version }}.tar.gz
-  sha256: 130d24d41f2ce4df1310c1da649dbcb64d9573f7350eec3d2db882a3296e04f3
+  sha256: bd1fb472c7abdcf6203cf1eaa1b65eb66265fe219c004b714f15fa56d5bc9e7d
 
 build:
   number: 0
